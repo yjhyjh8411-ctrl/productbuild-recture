@@ -79,6 +79,13 @@ body {
     margin-top: 10px;
 }
 
+.comments-section {
+    width: 100%;
+    max-width: 800px;
+    margin-top: 50px;
+    padding-bottom: 50px;
+}
+
 #theme-toggle {
     position: fixed;
     top: 20px;
